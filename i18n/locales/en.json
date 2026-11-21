@@ -237,6 +237,8 @@
       "calendarCaption": "Notifications and your calendar, one click on the clock away.",
       "appGridAlt": "The Helix app grid: a search field above the Helix apps, among them Audio Player, Calculator, Camera, Clocks, Contacts, Document Viewer, Maps, System Monitor and Weather.",
       "appGridCaption": "The app grid, with the Helix app suite.",
+      "loginAlt": "The Helix login screen: the time and date, Ann Smith’s initials and name, a password field with a Back button, and at the bottom the Helix logo, an accessibility button and a session menu set to Helix.",
+      "loginCaption": "Helix’s own login screen. The session menu switches back to GNOME at any time.",
       "fileChooser": {
         "title": "Open and save dialogs",
         "text": "One file chooser for every app, in Helix’s look: places, a list or a grid of thumbnails, and the same settings as GTK’s own."

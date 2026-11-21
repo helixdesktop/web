@@ -527,6 +527,21 @@ async function copyCommands(which: 'setup' | 'install') {
             </figure>
           </div>
         </div>
+
+        <div class="columns is-centered mt-5">
+          <div class="column is-8-desktop">
+            <figure class="shot">
+              <img
+                src="/screenshots/login-screen.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                :alt="t('home.tour.loginAlt')"
+              >
+              <figcaption>{{ t('home.tour.loginCaption') }}</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
