@@ -124,8 +124,8 @@
         "keepsSettings": "Keeps your apps and settings",
         "free": "Free and open (CC0)"
       },
-      "imageAlt": "The Helix notification list beside a calendar: grouped chat notifications, a mail and a software update notice, today's events, a world clock and media controls.",
-      "imageCaption": "Notifications, your calendar, world clocks and media controls, side by side.",
+      "imageAlt": "The Helix desktop: Files showing a Documents folder, Text Editor with a garden plan and a Terminal listing files, over an indigo wallpaper, with the top bar above and the dock of favourite apps below.",
+      "imageCaption": "Files, Text Editor and Terminal, all Helix apps, on the Helix desktop.",
       "agents": "New: Agent Access, so AI agents and command-line tools can work with your desktop under your control.",
       "agentsLink": "How it works"
     },
@@ -232,10 +232,10 @@
         "title": "Lock and login screens",
         "text": "A lock screen with media controls and notification summaries, and, if you want it, Helix’s own login screen, with its options in Settings."
       },
-      "quickSettingsAlt": "Helix quick settings: volume and brightness sliders, toggles for Wi-Fi, Bluetooth, airplane mode, night light, dark style and do not disturb, power modes, and lock, suspend, log out, restart and power off.",
-      "quickSettingsCaption": "Quick settings, in a teal accent colour.",
-      "loginAlt": "The Helix login screen: a clock and date, a user's initials and name, a password field, Restart and Power Off buttons, and a session menu set to Helix.",
-      "loginCaption": "Helix’s own login screen, here with a blue accent.",
+      "calendarAlt": "The Helix notification list beside a calendar: notifications from Files, Clocks and Calendar, a Do Not Disturb switch and a Clear button, and a month calendar.",
+      "calendarCaption": "Notifications and your calendar, one click on the clock away.",
+      "appGridAlt": "The Helix app grid: a search field above the Helix apps, among them Audio Player, Calculator, Camera, Clocks, Contacts, Document Viewer, Maps, System Monitor and Weather.",
+      "appGridCaption": "The app grid, with the Helix app suite.",
       "fileChooser": {
         "title": "Open and save dialogs",
         "text": "One file chooser for every app, in Helix’s look: places, a list or a grid of thumbnails, and the same settings as GTK’s own."

@@ -222,9 +222,9 @@ async function copyCommands(which: 'setup' | 'install') {
             <div class="column is-5-desktop">
               <figure class="screen-frame">
                 <img
-                  src="/screenshots/notifications-calendar.webp"
-                  width="780"
-                  height="582"
+                  src="/screenshots/desktop.webp"
+                  width="1600"
+                  height="1000"
                   :alt="t('home.hero.imageAlt')"
                 >
                 <figcaption>{{ t('home.hero.imageCaption') }}</figcaption>
@@ -503,25 +503,25 @@ async function copyCommands(which: 'setup' | 'install') {
           <div class="column is-4-desktop">
             <figure class="shot">
               <img
-                src="/screenshots/quick-settings.webp"
-                width="480"
-                height="500"
+                src="/screenshots/calendar-panel.webp"
+                width="800"
+                height="440"
                 loading="lazy"
-                :alt="t('home.tour.quickSettingsAlt')"
+                :alt="t('home.tour.calendarAlt')"
               >
-              <figcaption>{{ t('home.tour.quickSettingsCaption') }}</figcaption>
+              <figcaption>{{ t('home.tour.calendarCaption') }}</figcaption>
             </figure>
           </div>
           <div class="column is-8-desktop">
             <figure class="shot">
               <img
-                src="/screenshots/login-screen.webp"
-                width="1024"
-                height="640"
+                src="/screenshots/app-grid.webp"
+                width="1600"
+                height="1000"
                 loading="lazy"
-                :alt="t('home.tour.loginAlt')"
+                :alt="t('home.tour.appGridAlt')"
               >
-              <figcaption>{{ t('home.tour.loginCaption') }}</figcaption>
+              <figcaption>{{ t('home.tour.appGridCaption') }}</figcaption>
             </figure>
           </div>
         </div>
