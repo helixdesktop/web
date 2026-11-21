@@ -4,6 +4,8 @@ const { t } = useI18n()
 useSeoMeta({
   title: () => t('site.name'),
   description: () => t('home.description'),
+  ogTitle: () => t('site.defaultTitle'),
+  ogDescription: () => t('home.description'),
 })
 
 // Message keys, so the lists keep their order and icons in one place.
