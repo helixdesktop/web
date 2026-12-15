@@ -17,4 +17,5 @@ export const defaultLocale = 'en'
 
 export const locales: LocaleObject[] = [
   { code: 'en', language: 'en', name: 'English', dir: 'ltr', file: 'en.json' },
+  { code: 'pt-br', language: 'pt-BR', name: 'Português (Brasil)', dir: 'ltr', file: 'pt-br.json' },
 ]

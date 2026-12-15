@@ -1,0 +1,536 @@
+{
+  "_meta": {
+    "language": "Português (Brasil)",
+    "status": "machine",
+    "lastTranslator": "machine translation, unreviewed"
+  },
+  "site": {
+    "name": "Helix",
+    "defaultTitle": "Helix · Ambiente de trabalho compatível com GNOME, escrito em Rust",
+    "titleTemplate": "{title} · Helix",
+    "skipToContent": "Pular para o conteúdo",
+    "ogImageAlt": "O logotipo do Helix e a frase “Um novo ambiente de trabalho para Linux, com tudo o que você já usa” ao lado de uma captura do Helix com Arquivos, Editor de Texto e Terminal abertos."
+  },
+  "header": {
+    "navLabel": "Navegação principal",
+    "home": "Página inicial do Helix",
+    "menu": "Menu",
+    "nav": {
+      "features": "Recursos",
+      "agents": "Agentes",
+      "install": "Instalar",
+      "compatibility": "Compatibilidade",
+      "docs": "Documentação",
+      "news": "Notícias"
+    },
+    "search": {
+      "label": "Buscar na documentação",
+      "button": "Buscar na documentação",
+      "shortcut": "Ctrl K"
+    },
+    "theme": {
+      "toLight": "Mudar para o tema claro",
+      "toDark": "Mudar para o tema escuro"
+    },
+    "github": "Helix no GitHub"
+  },
+  "languagePicker": {
+    "label": "Idioma",
+    "current": "Idioma: {language}"
+  },
+  "footer": {
+    "about": "Um ambiente de trabalho compatível com GNOME, escrito em Rust. O código, os aplicativos e a especificação estão em domínio público (CC0-1.0).",
+    "specBuilt": "Documentação gerada a partir da versão {commit} da especificação",
+    "specBuiltOn": "Documentação gerada a partir da versão {commit} da especificação ({date})",
+    "docs": {
+      "label": "Documentação",
+      "heading": "Documentação",
+      "introduction": "Introdução",
+      "scope": "Escopo",
+      "compatibility": "Compatibilidade com GNOME",
+      "contracts": "Contratos",
+      "agentAccess": "Acesso de agentes"
+    },
+    "source": {
+      "label": "Código-fonte",
+      "heading": "Código-fonte"
+    },
+    "get": {
+      "label": "Obter o Helix",
+      "heading": "Obter o Helix",
+      "install": "Instalar",
+      "releases": "Versões",
+      "issues": "Issues",
+      "news": "Notícias",
+      "feed": "Feed de notícias (Atom)"
+    },
+    "legal": "GNOME é uma marca da Fundação GNOME. O Helix é um projeto independente, sem vínculo ou endosso da Fundação GNOME."
+  },
+  "search": {
+    "label": "Buscar na documentação",
+    "placeholder": "Buscar interfaces, esquemas, páginas…",
+    "inputLabel": "Termo de busca",
+    "resultsLabel": "Resultados",
+    "loading": "Carregando…",
+    "noResults": "Nenhum resultado para “{query}”.",
+    "help": "Digite para buscar na especificação. Use ↑ e ↓ para navegar, Enter para abrir e Esc para fechar.",
+    "close": "Fechar a busca"
+  },
+  "docs": {
+    "menuToggle": "Menu da documentação",
+    "sidebarLabel": "Documentação",
+    "specification": "Especificação",
+    "introduction": "Introdução",
+    "overview": "Visão geral",
+    "breadcrumbLabel": "Caminho de navegação",
+    "breadcrumbRoot": "Documentação",
+    "kind": {
+      "dbus": "Interface D-Bus",
+      "gsettings": "GSettings",
+      "wayland": "Wayland",
+      "extensions": "API de extensões",
+      "proposal": "Proposta"
+    },
+    "surroundLabel": "Página anterior e próxima",
+    "previous": "← Anterior",
+    "next": "Próxima →",
+    "onThisPage": "Nesta página",
+    "specSource": "Código-fonte da especificação",
+    "notFound": "Página não encontrada",
+    "englishOnly": "A documentação ainda está disponível apenas em inglês. {link}",
+    "englishOnlyLink": "Abrir esta página em inglês"
+  },
+  "error": {
+    "notFound": {
+      "title": "Página não encontrada",
+      "text": "A página que você procura não foi encontrada."
+    },
+    "other": {
+      "title": "Algo deu errado",
+      "text": "Ocorreu um erro inesperado. Tente novamente mais tarde."
+    },
+    "home": "Voltar à página inicial"
+  },
+  "home": {
+    "description": "O Helix é um ambiente de trabalho livre para Linux, compatível com GNOME. Seus aplicativos continuam funcionando, suas configurações acompanham você e dá para voltar ao GNOME pela tela de início de sessão a qualquer momento.",
+    "hero": {
+      "tag": "Usado no dia a dia como ambiente de trabalho principal",
+      "title": "Um novo ambiente de trabalho para Linux, {highlight}",
+      "titleHighlight": "com tudo o que você já usa",
+      "subtitle": "O Helix é uma alternativa compatível com GNOME. Seus aplicativos funcionam como estão, suas configurações acompanham você e dá para voltar ao GNOME pela tela de início de sessão a qualquer momento.",
+      "install": "Instalar o Helix",
+      "tour": "Veja o que vem com o Helix",
+      "facts": {
+        "nextToGnome": "Instalação junto com o GNOME",
+        "keepsSettings": "Mantém seus aplicativos e configurações",
+        "free": "Livre e aberto (CC0)"
+      },
+      "imageAlt": "O ambiente de trabalho do Helix com o aplicativo Arquivos mostrando a pasta Documentos, o Editor de Texto com um plano de jardinagem e um Terminal listando arquivos. O papel de parede é azul-índigo. No alto fica a barra superior e, embaixo, o dock dos aplicativos favoritos.",
+      "imageCaption": "Arquivos, Editor de Texto e Terminal, todos aplicativos do Helix, no seu ambiente de trabalho.",
+      "agents": "Novidade: Acesso de agentes. Agentes de IA e ferramentas de linha de comando podem trabalhar no seu ambiente de trabalho sob seu controle.",
+      "agentsLink": "Como funciona"
+    },
+    "why": {
+      "eyebrow": "Compatível com GNOME",
+      "title": "Experimente algo novo sem começar do zero",
+      "lead": "A compatibilidade com GNOME permite usar os aplicativos e as configurações do ambiente de trabalho presente no Ubuntu e em muitos outros sistemas Linux. O Helix tem aparência e comportamento próprios, e você continua no controle do computador.",
+      "apps": {
+        "title": "Seus aplicativos já funcionam",
+        "text": "Aplicativos do GNOME, navegadores como Chrome e Chromium, aplicativos Electron e Qt e programas mais antigos do X11 funcionam como estão, sem reinstalação."
+      },
+      "settings": {
+        "title": "Suas configurações acompanham você",
+        "text": "Papel de parede, tema escuro, fontes, layouts de teclado, atalhos e opções de acessibilidade são compartilhados com o GNOME. O Helix tem a sua cara desde a primeira sessão."
+      },
+      "switchBack": {
+        "title": "Volte quando quiser",
+        "text": "O Helix é instalado ao lado do GNOME, que continua disponível. Escolha o ambiente de trabalho sempre que iniciar uma sessão e mude de ideia quando quiser."
+      }
+    },
+    "install": {
+      "eyebrow": "Obter o Helix",
+      "title": "Instale o Helix em três etapas",
+      "lead": "O repositório do Helix oferece pacotes prontos para Ubuntu, Debian, Fedora e Arch Linux. Há pacotes para PCs e computadores ARM. No Arch, há pacotes só para PCs. O Helix é instalado junto com o ambiente que você já usa.",
+      "install": {
+        "title": "Instale",
+        "text": "Instale {full}. Ele inclui {desktop}, os aplicativos ({apps}) e tudo de que o Helix precisa.",
+        "commandTitle": "Instalar o Helix ({manager})",
+        "commandLabel": "Comando para instalar o Helix com {manager}",
+        "copy": "Copiar",
+        "copied": "Copiado",
+        "copiedAnnouncement": "Comando copiado",
+        "guideLink": "guia completo de instalação",
+        "updates": "A partir daí, o Helix é atualizado junto com o restante do sistema.",
+        "manual": "Prefere baixar os pacotes sem adicionar um repositório? Encontre os pacotes nas {desktopReleases} e nas {appsReleases}. Veja os detalhes no {guide}.",
+        "desktopReleases": "versões do ambiente de trabalho",
+        "appsReleases": "versões dos aplicativos"
+      },
+      "login": {
+        "title": "Encerre a sessão e escolha o Helix",
+        "text": "Na tela de início de sessão, escolha {helix} no menu de sessões e entre. No Ubuntu, o menu fica no botão de engrenagem que aparece ao escolher seu nome."
+      },
+      "reassure": {
+        "lead": "Sua sessão do GNOME continua instalada.",
+        "text": "Para voltar, encerre a sessão e escolha o GNOME na tela de início de sessão. As configurações são compartilhadas, então você as mantém nos dois ambientes."
+      },
+      "greeter": {
+        "summary": "Opção avançada: use a tela de início de sessão do Helix",
+        "intro": "A opção é facultativa e, por enquanto, só está disponível no Ubuntu e no Debian. Instale {package} pelo repositório do Helix. O pacote inclui o greetd. Depois, troque a tela de início de sessão e reinicie:",
+        "switchLabel": "Comandos para mudar para a tela de início de sessão do Helix",
+        "back": "Para voltar à tela anterior ou se a tela de início de sessão não aparecer, primeiro pressione Ctrl+Alt+F3 para entrar pelo modo de texto:",
+        "backLabel": "Comandos para voltar ao GDM",
+        "settings": "Com a tela em uso, o painel Tela de início de sessão em Configurações permite ajustar a lista de usuários, o aviso, a cor de destaque e o formato do relógio."
+      },
+      "nvidia": {
+        "title": "Tem uma placa de vídeo NVIDIA?",
+        "text": "O Helix precisa que a opção de modesetting do driver da NVIDIA esteja ativada ({option}). Você só precisa configurá-la uma vez."
+      },
+      "help": {
+        "title": "Precisa de ajuda?",
+        "text": "O guia completo cobre cada etapa. Você também pode fazer uma pergunta ou relatar um problema no GitHub.",
+        "guide": "Guia completo de instalação",
+        "ask": "Pergunte ou relate um problema"
+      },
+      "managers": {
+        "apt": "Ubuntu, Debian",
+        "dnf": "Fedora, RHEL",
+        "pacman": "Arch Linux"
+      },
+      "repo": {
+        "title": "Adicione o repositório do Helix",
+        "text": "Escolha o gerenciador de pacotes e execute os comandos uma vez em um terminal. Eles adicionam a chave de assinatura e o repositório para que o sistema possa instalar e atualizar o Helix.",
+        "choose": "Gerenciador de pacotes",
+        "commandTitle": "Adicionar o repositório ({manager})",
+        "commandLabel": "Comandos para adicionar o repositório do Helix com {manager}",
+        "pacmanNote": "A impressão digital identifica a chave de assinatura do repositório. Confira se ela é igual à exibida em packages.dakr.io/helix antes de confiar na chave."
+      }
+    },
+    "tour": {
+      "eyebrow": "O que vem com o Helix",
+      "title": "Um ambiente de trabalho completo para o dia a dia",
+      "lead": "O Helix é um ambiente de trabalho completo, que as pessoas já usam no dia a dia, com tudo o que você espera encontrar.",
+      "topBar": {
+        "title": "Barra superior e configurações rápidas",
+        "text": "Volume, brilho, Wi-Fi, Bluetooth, modos de energia, luz noturna e tema escuro a um clique de distância."
+      },
+      "notifications": {
+        "title": "Notificações e calendário",
+        "text": "Veja suas notificações ao lado de um calendário com seus eventos, relógios mundiais, previsão do tempo e controles de mídia."
+      },
+      "overview": {
+        "title": "Visão geral e espaços de trabalho",
+        "text": "Veja todas as janelas abertas de uma vez e distribua suas tarefas por espaços de trabalho que aparecem conforme a necessidade."
+      },
+      "appGrid": {
+        "title": "Grade de aplicativos e dock",
+        "text": "Encontre aplicativos na grade, organize-os em pastas e fixe seus favoritos no dock, disponível desde o início."
+      },
+      "screenshots": {
+        "title": "Capturas e gravação de tela",
+        "text": "Faça uma captura ou grave um vídeo da tela com as ferramentas integradas."
+      },
+      "lock": {
+        "title": "Telas de bloqueio e início de sessão",
+        "text": "A tela de bloqueio tem controles de mídia e resumos de notificações. O Helix também oferece uma tela própria para iniciar a sessão, que você pode escolher e ajustar em Configurações."
+      },
+      "calendarAlt": "A lista de notificações do Helix ao lado do calendário do mês. Aparecem notificações de Arquivos, Relógios e Calendário, um controle Não perturbe e um botão Limpar.",
+      "calendarCaption": "Veja as notificações e o calendário com um clique no relógio.",
+      "appGridAlt": "A grade do Helix tem um campo de busca acima dos aplicativos, entre eles Reprodutor de Áudio, Calculadora, Câmera, Relógios, Contatos, Visualizador de Documentos, Mapas, Monitor do Sistema e Tempo.",
+      "appGridCaption": "A grade com os aplicativos do Helix.",
+      "loginAlt": "A tela de início de sessão do Helix mostra a hora e a data, o nome e as iniciais de Ann Smith e um campo de senha com o botão Voltar. Na parte de baixo, aparecem o logotipo do Helix, um botão de acessibilidade e o menu de sessões com Helix selecionado.",
+      "loginCaption": "A tela de início de sessão do Helix. Pelo menu de sessões, você pode voltar ao GNOME quando quiser.",
+      "fileChooser": {
+        "title": "Janelas de abrir e salvar",
+        "text": "Um seletor de arquivos para todos os aplicativos, com o visual do Helix, locais, lista ou grade de miniaturas e as mesmas configurações do seletor do GTK."
+      },
+      "languages": {
+        "title": "Em 12 idiomas",
+        "text": "O ambiente de trabalho e as telas de bloqueio e início de sessão estão disponíveis em espanhol, francês, alemão, português, russo, chinês, japonês e outros idiomas. A interface é espelhada para idiomas escritos da direita para a esquerda."
+      },
+      "extensions": {
+        "title": "Extensões próprias",
+        "text": "Adicione itens ao painel e ao dock, além de controles às configurações rápidas. Cada extensão roda como um programa separado e pode ser executada em um ambiente isolado."
+      }
+    },
+    "apps": {
+      "title": "Vem com aplicativos próprios",
+      "text": "O Helix vem com aplicativos feitos para o dia a dia, como gerenciador de arquivos, terminal, editor de texto, configurações e navegador. Os aplicativos do GNOME que você já tem também funcionam.",
+      "names": {
+        "files": "Arquivos",
+        "terminal": "Terminal",
+        "textEditor": "Editor de Texto",
+        "settings": "Configurações",
+        "web": "Web"
+      },
+      "more": "e mais",
+      "link": "Conheça os aplicativos do Helix"
+    },
+    "access": {
+      "title": "Acessível e feito para se adaptar a você",
+      "intro": "O Helix foi feito para que qualquer pessoa possa usá-lo do seu jeito.",
+      "keyboard": "Controle pelo teclado da barra superior, das configurações rápidas, das notificações, dos menus e das caixas de diálogo",
+      "screenReader": "Suporte a leitores de tela",
+      "contrast": "Alto contraste, texto maior e movimento reduzido",
+      "keyboardAndZoom": "Teclado virtual e lupa",
+      "accent": "Aplica sua cor de destaque e seu tema escuro ao ambiente de trabalho e aos aplicativos",
+      "note": "Algumas partes do ambiente ainda não funcionam com leitores de tela ou texto maior. Acompanhamos essas limitações publicamente e estamos trabalhando nelas."
+    },
+    "differences": {
+      "eyebrow": "Antes de mudar",
+      "title": "Familiar no essencial e cuidadoso nos detalhes",
+      "lead": "Você pode experimentar o Helix à vontade. O GNOME continua no computador, e dá para escolher entre os dois na tela de início de sessão. Veja o que esperar.",
+      "touchesTitle": "Detalhes que fazem diferença",
+      "safeChoices": {
+        "title": "Opções seguras por padrão",
+        "text": "Quando uma caixa de diálogo aparece, Enter seleciona a opção segura, como Cancelar ou Negar. Teclas pressionadas no instante em que ela abre são ignoradas, para evitar aprovações acidentais."
+      },
+      "extensions": {
+        "title": "Falhas em extensões ficam isoladas",
+        "text": "Cada extensão roda por conta própria. Se uma falhar, o restante do ambiente de trabalho continua funcionando."
+      },
+      "logout": {
+        "title": "A sessão é encerrada mesmo se um aplicativo travar",
+        "text": "Uma falha em um aplicativo pode atrasar o encerramento da sessão, mas ele prossegue."
+      },
+      "look": {
+        "title": "Um visual próprio",
+        "text": "A barra superior, a visão geral e a tela de bloqueio têm o visual do Helix, com texto legível e foco do teclado visível. Seus aplicativos continuam com o mesmo visual."
+      },
+      "notesTitle": "Vale saber",
+      "shellExtensions": {
+        "title": "Extensões do GNOME Shell são exclusivas do GNOME",
+        "text": "O Helix tem extensões próprias. Suas extensões do GNOME continuam instaladas para quando você voltar a usá-lo."
+      },
+      "notACopy": {
+        "title": "O Helix tem seu próprio visual",
+        "text": "O Helix funciona com os aplicativos e as configurações do GNOME e tem seu próprio ambiente de trabalho."
+      },
+      "young": {
+        "title": "Um programa ainda jovem",
+        "text": "As traduções automáticas para 12 idiomas ainda aguardam revisão. Alguns equipamentos, como telas sensíveis ao toque e mesas digitalizadoras, ainda aguardam testes em dispositivos reais."
+      },
+      "link": "Confira a compatibilidade e as limitações",
+      "hardened": {
+        "title": "Proteções nas operações mais sensíveis",
+        "text": "As miniaturas são geradas em ambiente isolado. As interfaces privadas do ambiente verificam quem as chama, e links e downloads de origem não confiável pedem confirmação antes de abrir."
+      }
+    },
+    "how": {
+      "eyebrow": "Detalhes técnicos",
+      "title": "Como o Helix funciona",
+      "text": "O Helix é um ambiente de trabalho independente, escrito em Rust para ser confiável. Ele implementa as mesmas interfaces públicas que os aplicativos e as ferramentas do GNOME usam. Todas estão descritas em uma especificação aberta. Veja os detalhes na documentação.",
+      "docs": "Leia a documentação",
+      "compatibility": "Compatibilidade com GNOME",
+      "scope": "Escopo",
+      "contracts": "Interfaces e contratos",
+      "agents": "Acesso de agentes",
+      "extensions": "Extensões"
+    },
+    "source": {
+      "title": "Livre e aberto para todos",
+      "text": "O Helix, seus aplicativos e sua especificação estão em domínio público (CC0). Você tem liberdade para usar, compartilhar e modificar tudo, sem condições. Acompanhe o projeto, relate um problema ou contribua.",
+      "install": "Instalar o Helix",
+      "desktop": "O ambiente de trabalho e sua tela de início de sessão.",
+      "apps": "Arquivos, Terminal, Editor de Texto, Configurações, Web e mais.",
+      "spec": "A especificação aberta em que a documentação se baseia."
+    },
+    "agents": {
+      "eyebrow": "Suporte integrado a agentes",
+      "title": "Deixe agentes de IA ajudar, sob seu controle",
+      "lead": "O Acesso de agentes permite que assistentes de programação, scripts e outros agentes leiam o seu ambiente de trabalho e interajam com ele pelo comando {command}. O ambiente aplica os limites e mantém o recurso desativado até você ligá-lo.",
+      "levels": {
+        "title": "Você escolhe o limite entre quatro níveis",
+        "text": "Somente leitura, Controlar o ambiente de trabalho, Controlar aplicativos e Tela e entrada. Cada agente só recebe o que você aprovar em uma solicitação que apenas você, no computador, pode responder."
+      },
+      "indicator": {
+        "title": "Você sempre pode ver e interromper a atividade",
+        "text": "Quando um agente está trabalhando, a barra superior mostra sua atividade e oferece a opção Parar. Ao tocar no teclado ou mover o ponteiro, a digitação e os cliques do agente param na hora."
+      },
+      "never": {
+        "title": "Algumas áreas ficam sempre protegidas",
+        "text": "A tela de bloqueio, os campos de senha, as solicitações de senha do sistema, o aplicativo Configurações e os aplicativos que você excluir ficam fora do alcance dos agentes."
+      },
+      "log": {
+        "title": "Um registro do que o agente fez",
+        "text": "Cada solicitação fica registrada, inclusive as recusadas, sem os textos ou segredos envolvidos. Leia o registro em Configurações ou com {command}."
+      },
+      "terminalCaption": "Com acesso no nível Controlar o ambiente de trabalho:",
+      "terminalLabel": "Exemplos de comandos do helix-agent",
+      "learnMore": "Como funciona o Acesso de agentes",
+      "contract": "Leia o contrato"
+    }
+  },
+  "agents": {
+    "meta": {
+      "title": "Acesso de agentes",
+      "description": "O Acesso de agentes permite que agentes de IA e ferramentas de linha de comando leiam o ambiente de trabalho do Helix e interajam com ele pelo helix-agent. Você controla os níveis de acesso, as solicitações de consentimento, as exclusões e o registro de atividades, e pode interromper os agentes pelo indicador."
+    },
+    "hero": {
+      "tag": "Acesso de agentes",
+      "title": "Agentes de IA no seu ambiente de trabalho, {highlight}",
+      "titleHighlight": "com você no controle",
+      "subtitle": "Assistentes de programação, scripts e outros agentes podem ler e interagir com sua sessão do Helix pelo comando {command}. O ambiente define o que eles podem fazer, pede sua aprovação antes de conceder acesso e mostra quando algum deles está trabalhando.",
+      "docs": "Leia o contrato",
+      "cli": "Referência de comandos",
+      "offNote": "Desativado por padrão. Ative em {path}."
+    },
+    "settingsPath": "Configurações › Privacidade e segurança › Acesso de agentes",
+    "principles": {
+      "eyebrow": "As regras básicas",
+      "title": "Como você mantém o controle",
+      "shell": {
+        "title": "O ambiente de trabalho aplica os limites",
+        "text": "O shell verifica cada solicitação. {command} é um cliente simples, sem regras próprias, então um programa que fala diretamente com o shell passa pelas mesmas verificações."
+      },
+      "consent": {
+        "title": "Você aprova cada agente",
+        "text": "Na primeira solicitação, aparecem o nome do agente, o acesso pedido e três opções: Negar, Permitir nesta sessão e Sempre permitir. Agentes não podem responder pelo D-Bus nem por entrada simulada. Negar recebe o foco, e teclas e cliques são ignorados no primeiro segundo."
+      },
+      "off": {
+        "title": "O recurso fica desativado até você ligá-lo",
+        "text": "O acesso só é possível depois que você ativa o Acesso de agentes. Desativar o recurso encerra na hora o acesso de todos os agentes."
+      },
+      "noSelfGrant": {
+        "title": "Agentes dependem da sua autorização para acessar",
+        "text": "Um agente não pode conceder acesso a si mesmo por uma solicitação, e alterar as configurações por si só não concede nada. Solicitações de aplicativos isolados (Flatpak, Snap) são sempre recusadas."
+      }
+    },
+    "levels": {
+      "eyebrow": "Níveis de acesso",
+      "title": "Quatro níveis de acesso, cada um incluindo o anterior",
+      "lead": "Você define o limite de acesso e cada agente recebe apenas o que você aprovar na solicitação. Diminuir o nível reduz o acesso de todos os agentes na hora. Aumentá-lo mantém as permissões atuais.",
+      "readOnly": {
+        "name": "Somente leitura",
+        "text": "Ver janelas, aplicativos, espaços de trabalho, monitores, notificações e arquivos recentes, buscar arquivos e aguardar janelas. Fazer uma pergunta, pedir uma resposta de sim ou não ou criar um lembrete para você."
+      },
+      "desktop": {
+        "name": "Controlar o ambiente de trabalho",
+        "text": "Também abrir aplicativos, arquivos e links, gerenciar janelas e espaços de trabalho, alterar configurações rápidas, ajustar volume e brilho e mostrar notificações identificadas com o nome do agente."
+      },
+      "apps": {
+        "name": "Controlar aplicativos",
+        "text": "Também ler e usar botões, campos e menus dos aplicativos pela árvore de acessibilidade, como faz um leitor de tela."
+      },
+      "screen": {
+        "name": "Tela e entrada",
+        "text": "Também fazer capturas de tela e enviar teclas, texto, cliques e rolagem para uma janela. Esse nível tem uma opção própria em Configurações e exibe um aviso."
+      },
+      "switchesTitle": "Controles separados",
+      "on": "Ativado por padrão",
+      "off": "Desativado por padrão",
+      "notifications": {
+        "name": "Notificações",
+        "text": "Agentes podem ler títulos e conteúdo das notificações. Com a opção desativada, eles só veem qual aplicativo enviou cada notificação e quando."
+      },
+      "clipboard": {
+        "name": "Área de transferência",
+        "text": "Agentes podem ler e alterar a área de transferência. Dados copiados por Configurações, por solicitações do sistema ou por aplicativos excluídos continuam protegidos, assim como os segredos dos gerenciadores de senhas."
+      },
+      "textFields": {
+        "name": "Ler campos de texto",
+        "text": "Agentes que controlam aplicativos podem ler o que foi digitado nos campos de texto desses aplicativos."
+      },
+      "confirm": {
+        "name": "Confirmar ações sensíveis",
+        "text": "Você confirma cada ação sensível antes que ela aconteça. Isso inclui fechar uma janela, alternar o Wi-Fi ou o modo avião e qualquer ação que o agente sinalizar como envio, exclusão ou pagamento."
+      },
+      "remote": {
+        "name": "Sessões remotas",
+        "text": "Agentes que rodam em uma sessão remota (SSH) precisam da sua permissão."
+      }
+    },
+    "watch": {
+      "eyebrow": "Durante a atividade",
+      "title": "Você sempre pode ver e interromper a atividade",
+      "indicator": {
+        "title": "Um indicador na barra superior",
+        "text": "Quando um agente está ativo, aparece na barra superior um indicador semelhante ao de compartilhamento de tela. O indicador fica sempre visível durante a atividade. Seu menu lista os agentes ativos e seus níveis e avisa quando um agente está fazendo capturas de tela ou enviando entradas."
+      },
+      "stop": {
+        "title": "Interrompa cada agente separadamente",
+        "text": "A opção Parar encerra o acesso do agente na hora. Mesmo que ele tenha permissão permanente, o acesso fica suspenso pelo restante da sessão. Na próxima solicitação, você será consultado de novo."
+      },
+      "hardStop": {
+        "title": "Sua interação tem prioridade",
+        "text": "Pressione uma tecla, clique, mova o ponteiro, role ou toque na tela para interromper imediatamente a digitação e os cliques de um agente, mesmo no meio de uma palavra. Novas entradas de agentes são recusadas nos dois segundos seguintes."
+      },
+      "locked": {
+        "title": "A tela bloqueada impede a atividade",
+        "text": "Com a tela bloqueada, agentes ficam sem acesso e qualquer solicitação de consentimento que estava na tela desaparece sem resposta."
+      }
+    },
+    "never": {
+      "eyebrow": "Áreas e dados protegidos",
+      "title": "O que fica fora do alcance dos agentes",
+      "lead": "Essas proteções são permanentes e independem das configurações.",
+      "lockScreen": "A tela de bloqueio e a tela de início de sessão.",
+      "passwords": "Campos de senha. Agentes não podem ler nem preencher o conteúdo desses campos.",
+      "prompts": "Solicitações do sistema. Enquanto uma solicitação de senha, chaveiro, rede, pareamento Bluetooth ou consentimento estiver aberta, agentes não podem ler aplicativos, fazer capturas de tela, enviar entradas ou usar a área de transferência.",
+      "settings": "O aplicativo Configurações, incluindo a página Acesso de agentes.",
+      "excluded": "Aplicativos excluídos. Suas janelas ficam fora das listas, os agentes não podem abrir nem controlar esses aplicativos, e eles aparecem cobertos de preto nas capturas de tela.",
+      "screenshots": "O compositor produz as capturas de tela com caixas de diálogo, notificações e janelas protegidas cobertas de preto. O ponteiro fica fora da imagem."
+    },
+    "settings": {
+      "eyebrow": "Configurações",
+      "title": "Todos os controles em uma página",
+      "text": "Em {path} ficam o controle principal, o nível de acesso, a escolha de pedir autorização a cada sessão ou lembrar dos agentes, os controles acima e os aplicativos excluídos. A página lista os agentes autorizados por programa, com as opções Revogar, Esquecer e Revogar tudo, e mostra os lembretes que eles criaram."
+    },
+    "log": {
+      "eyebrow": "Transparência",
+      "title": "Um registro de atividades que você pode consultar",
+      "text": "O shell registra todas as solicitações dos agentes, inclusive as recusadas, e suas respostas aos pedidos de aprovação. Em Configurações, abra Ver atividade ou execute {command}.",
+      "private": "O registro deixa de fora o que os agentes digitaram ou leram, como textos, conteúdo da área de transferência, notificações, títulos de janelas, valores de campos e termos pesquisados. Para links, ficam apenas o esquema e o host.",
+      "retention": "Os registros ficam nos seus próprios arquivos por 30 dias por padrão. Você pode ajustar para 1 a 365 dias e apagá-los em Configurações."
+    },
+    "cli": {
+      "eyebrow": "Para agentes e quem os desenvolve",
+      "title": "Um comando para agentes",
+      "lead": "{command} mostra texto legível no terminal e JSON quando a saída é redirecionada por um pipe. Cada tipo de recusa tem seu próprio código de saída, para que o agente saiba quando precisa de você. O comando inclui uma página de manual e preenchimento automático para bash, zsh e fish.",
+      "exampleLabel": "Um exemplo de sessão com helix-agent",
+      "name": "Defina {variable} para exibir o nome do agente nas solicitações, no indicador e no registro. O nome serve só para exibição. Os agentes são identificados pelo programa que executam.",
+      "refusal": "Com o acesso desativado, a resposta informa o estado e onde alterá-lo:",
+      "refusalLabel": "Resposta JSON quando o Acesso de agentes está desativado"
+    },
+    "limits": {
+      "eyebrow": "Vale saber",
+      "title": "Limites do recurso",
+      "isolation": {
+        "title": "O isolamento de programas é separado",
+        "text": "Um programa que você executa sem isolamento já pode alterar seus arquivos e configurações. O Acesso de agentes controla o que eles fazem pelo ambiente de trabalho e exige que você autorize o acesso."
+      },
+      "sensitive": {
+        "title": "O ambiente depende do agente para identificar certas ações sensíveis",
+        "text": "Agentes devem sinalizar ações de envio, exclusão e pagamento como sensíveis, para pedir sua confirmação primeiro. Fechar janelas e alternar o Wi-Fi ou o modo avião sempre são ações sensíveis."
+      },
+      "x11": {
+        "title": "A proteção de campos de senha depende do aplicativo",
+        "text": "A digitação em um campo de senha é bloqueada quando o aplicativo informa que se trata de um campo de senha. GTK, Qt, Firefox e Chromium fazem isso. Em aplicativos X11 mais antigos, a verificação pode ficar indisponível."
+      }
+    },
+    "docs": {
+      "title": "Todos os detalhes",
+      "lead": "O Acesso de agentes está descrito em uma especificação aberta, como tudo no Helix.",
+      "contract": "Contrato do Acesso de agentes",
+      "cli": "Referência de comandos do helix-agent",
+      "interface": "Interface D-Bus do shell",
+      "settings": "Chaves de configuração"
+    }
+  },
+  "news": {
+    "meta": {
+      "title": "Notícias",
+      "description": "Notícias do projeto Helix sobre versões, andamento e notas."
+    },
+    "eyebrow": "Notícias",
+    "title": "Notícias do Helix",
+    "lead": "Versões, andamento e notas do projeto.",
+    "empty": "Ainda não há notícias.",
+    "readMore": "Leia mais",
+    "byline": "Por {author}",
+    "back": "Todas as notícias",
+    "englishOnly": "As notícias estão disponíveis apenas em inglês.",
+    "feed": "Assinar (feed Atom)",
+    "feedTitle": "Notícias do Helix",
+    "notFound": "Publicação não encontrada"
+  }
+}
