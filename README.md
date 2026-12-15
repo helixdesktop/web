@@ -124,8 +124,8 @@ write the file, run `pnpm dev` to read it at `/news/<name>`, then commit it.
 The site's text — navigation, footer, landing page, install instructions,
 button and accessibility labels, alt text, page titles and descriptions, the
 404 page and the docs page chrome — comes from message files, one per
-language, in `i18n/locales/`. English (`en.json`) is the source and the only
-language so far; the planned languages are tracked in
+language, in `i18n/locales/`. English (`en.json`) is the source; Brazilian
+Portuguese is also available. The planned languages are tracked in
 [issue #1](https://github.com/helixdesktop/web/issues/1).
 
 - English stays at the root URLs (`/`, `/docs/…`). Every other language gets
@@ -191,6 +191,7 @@ and update the table.
 | Language | File | Status |
 |---|---|---|
 | English | `en.json` | source |
+| Português (Brasil) | `pt-br.json` | machine, unreviewed |
 
 ### Documentation stays English
 
